@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "150270744259",
+    "project_id": "homedecorproject-8f36c",
+    "storage_bucket": "homedecorproject-8f36c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:150270744259:android:be6d07279d6db0a0177476",
+        "android_client_info": {
+          "package_name": "com.HomeDecorProj.flutter_after_sm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu7geRty7z7bRmHyuN2RX_CyLXuK2H4Fk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
